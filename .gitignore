@@ -1,0 +1,8 @@
+# Cargo 빌드 결과물
+target/
+
+# rustc로 직접 컴파일한 실행 파일
+/hello_world/main
+
+# macOS
+.DS_Store
